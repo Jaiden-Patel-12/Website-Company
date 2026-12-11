@@ -1,4 +1,3 @@
-# JSP Web Lab Website Development Company
 # JSP Web Lab – Website Development Business
 
 ## Introduction
